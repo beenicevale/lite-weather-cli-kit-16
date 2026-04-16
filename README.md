@@ -1,2 +1,9 @@
-# lite-weather-cli-kit-16
-A simple weather cli project
+# Weather Cli
+
+A simple weather cli project.
+\n
+## Getting Started
+
+```bash
+python weather.py
+```
